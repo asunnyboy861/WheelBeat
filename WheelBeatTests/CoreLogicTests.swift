@@ -125,6 +125,24 @@ final class CoreLogicTests: XCTestCase {
         XCTAssertEqual(plan.trackIds, [a.id])
     }
 
+    func testLocalPassProducesSuggestionForMessyTrack() {
+        let messy = Track(fileName: "01 - The Band - Great Song.mp3", relativePath: "x.mp3", contentHash: "h", format: "mp3", duration: 200, folder: "Best Of 90s", displayTitle: "01 - The Band - Great Song.mp3", displayArtist: "", displayAlbum: "", displayTrackNo: nil, needsReview: true)
+        let result = LibraryAIService.localPass(on: [messy])
+        XCTAssertEqual(result.suggestions.count, 1)
+        let s = result.suggestions[0]
+        XCTAssertEqual(s.after.trackNo, 1)
+        XCTAssertEqual(s.after.title, "The Band - Great Song")
+        XCTAssertFalse(s.after.album.isEmpty)
+        XCTAssertTrue(s.needsReview)
+    }
+
+    func testLocalPassSkipsCleanTrack() {
+        let clean = Track(fileName: "song.mp3", relativePath: "x.mp3", contentHash: "h2", format: "mp3", duration: 200, displayTitle: "Song", displayArtist: "Artist", displayAlbum: "Album", needsReview: false)
+        let result = LibraryAIService.localPass(on: [clean])
+        XCTAssertTrue(result.suggestions.isEmpty)
+        XCTAssertTrue(result.remainingTracks.isEmpty)
+    }
+
     func testParseTracklistText() {
         let text = """
         1. First Song 3:21
