@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — WheelBeat</title>
+<style>
+:root{--bg:#101113;--panel:#181a1d;--amber:#FF6A1A;--cream:#F6F1E7;--muted:#9ca3af;--line:#2a2d33}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+a{color:var(--amber)}.wrap{max-width:820px;margin:0 auto;padding:0 22px}
+header{padding:24px 0;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px}
+.logo{width:40px;height:40px;border-radius:11px;background:radial-gradient(circle at 50% 50%,#FF6A1A 0 46%,#1b1d20 47% 100%);display:grid;place-items:center;color:#101113;font-weight:900}
+nav{display:flex;gap:18px;margin-top:12px;font-size:14px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none}
+h1{font-size:34px;margin:34px 0 8px}h2{font-size:20px;margin:28px 0 8px}
+p,li{color:#d8d2c7;font-size:15px}.meta{color:var(--muted);font-size:13px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:var(--panel);color:var(--cream)}
+footer{border-top:1px solid var(--line);padding:26px 0 44px;margin-top:40px;color:var(--muted);font-size:13px}footer a{margin-right:14px}
+strong{color:var(--cream)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><div class="logo">W</div>WheelBeat</div>
+<nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav></div></header>
+<main class="wrap">
+<h1>Privacy Policy</h1>
+<p class="meta">Effective: December 26, 2026 · Last updated: December 26, 2026</p>
+<p>WheelBeat ("we", "us", or "the app") is a local-first music player published by he zhou. This policy explains what data the app handles, where it goes, and the choices you have. <strong>Your audio files never leave your device.</strong></p>
+
+<h2>1. Summary</h2>
+<ul>
+<li>No account or login is required. We do not ask for your name, phone number, or address to use the app.</li>
+<li>We do not show ads, do not use advertising identifiers (IDFA), and do not track you across apps or websites. No App Tracking Transparency prompt is shown because there is no tracking.</li>
+<li>Your imported music, artwork, playlists, A-B loops, and playback history stay in the app's local storage on your iPhone.</li>
+<li>AI features are opt-in. You choose on-device only, or allow cloud AI. Cloud AI receives only track tag text, file/folder names, and cover photos you select — never your audio.</li>
+<li>You can clear saved AI suggestions at any time in Settings → Clear AI History.</li>
+</ul>
+
+<h2>2. Data we handle</h2>
+<table>
+<tr><th>Data</th><th>Where it is stored</th><th>Leaves your device?</th><th>Purpose &amp; control</th></tr>
+<tr><td>Audio files you import</td><td>App sandbox on your iPhone</td><td>Never</td><td>Playback, A-B looping, import. Delete anytime in the app.</td></tr>
+<tr><td>Track tags, file names, folder names, duration, waveform data, artwork</td><td>Local database on your iPhone</td><td>Only if you allow cloud AI, and only the subset needed for the request</td><td>Library organization, search, AI tag suggestions. You can use on-device AI only or disable AI.</td></tr>
+<tr><td>Cover / CD back cover photos you choose</td><td>Processed locally; a compressed copy (≤1024px, EXIF removed) may be sent if you allow cloud vision</td><td>Only when you choose cloud vision (Pro)</td><td>Reading album and track names. Never used for advertising or tracking.</td></tr>
+<tr><td>Playlists, favorites, A-B loops, playback position, settings</td><td>Local database / app preferences on your iPhone</td><td>No</td><td>Restoring your library state across launches.</td></tr>
+<tr><td>Random device-scoped identifier (UUID) for AI rate limiting</td><td>iOS Keychain on your iPhone</td><td>Sent to WheelBeat's AI proxy to count requests per device</td><td>Fair-use rate limiting (e.g., per-hour and per-day caps). Not linked to your identity or advertising ID; regenerated if you reinstall.</td></tr>
+<tr><td>Subscription receipt (StoreKit signed transaction)</td><td>iOS Keychain / StoreKit</td><td>Sent only to WheelBeat's AI proxy when you use included cloud AI</td><td>Verify that a cloud AI request comes from an active WheelBeat Pro subscriber.</td></tr>
+<tr><td>Your own AI provider API key (optional, Pro)</td><td>iOS Keychain only</td><td>Sent directly to the AI provider you chose</td><td>Bring-your-own-key AI. We never receive or store your key.</td></tr>
+<tr><td>Feedback you submit through Contact Support (name, email, subject, message)</td><td>Our feedback service (Cloudflare-hosted backend at msg.calcs.top)</td><td>Yes, when you submit the form</td><td>To respond to your feedback. We only use your email to reply.</td></tr>
+</table>
+
+<h2>3. AI features and sub-processors</h2>
+<p>When you enable cloud AI, WheelBeat uses the following service providers as sub-processors. Requests include only the minimum data needed for the task.</p>
+<ul>
+<li><strong>Apple</strong> — on-device Apple Intelligence and Private Cloud Compute (if available on your device and region) for local AI; StoreKit for purchases; iCloud is not used by WheelBeat for sync in this version.</li>
+<li><strong>Cloudflare, Inc.</strong> — hosts our AI proxy (Cloudflare Workers). The proxy forwards requests and counts rate limits; it does not log request payloads or audio.</li>
+<li><strong>Zhipu AI (Z.ai / BigModel)</strong> — provides the GLM-5.3-Flash model used for cloud AI tag suggestions and cover reading. We send only tag text, file/folder names, and user-selected cover images. We never send audio files. Data is used to produce the requested suggestion and is not used for advertising. Please see Zhipu's terms and privacy policy for their processing practices.</li>
+<li><strong>Your chosen AI provider</strong> — if you enable Bring Your Own Key, requests go directly from your device to that provider (for example OpenAI, Anthropic, Google Gemini, DeepSeek, or Zhipu). Their privacy policies apply.</li>
+</ul>
+<p>We do not sell your personal information and do not share data for cross-context behavioral advertising.</p>
+
+<h2>4. What we do NOT collect</h2>
+<ul>
+<li>Audio content, voice recordings, or waveform data from your files are never uploaded.</li>
+<li>We do not collect precise or coarse location, contacts, health data, or photos other than the specific image you pick for CD cover scanning.</li>
+<li>We do not use third-party analytics or advertising SDKs.</li>
+<li>We do not require or create an account.</li>
+</ul>
+
+<h2>5. Retention</h2>
+<ul>
+<li>Local data remains on your device until you delete it or delete the app. Deleting a track moves the file to the app's Recently Deleted folder for 30 days so you can undo, then it is removed.</li>
+<li>AI request rate-limit counters are stored on our proxy for a short rolling window (hours to days) and are not tied to your identity.</li>
+<li>Feedback submissions are retained for as long as needed to handle your request and improve the app.</li>
+</ul>
+
+<h2>6. Your choices and rights</h2>
+<ul>
+<li><strong>Consent:</strong> You control whether cloud AI is allowed. You can choose "Use On-Device Only" at any time.</li>
+<li><strong>Delete:</strong> Delete tracks, playlists, loops, and AI history inside the app, or delete the app to remove all local data.</li>
+<li><strong>CCPA/CPRA:</strong> California residents may request to know, delete, or correct personal information. We do not sell or share personal information. Contact us to exercise these rights.</li>
+<li><strong>GDPR/UK GDPR:</strong> Where applicable, our legal bases are performing the service you request, your consent for cloud AI, and legitimate interests in preventing abuse of the AI proxy. You may withdraw consent at any time.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>WheelBeat is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has sent us personal information, contact us and we will delete it.</p>
+
+<h2>8. Security</h2>
+<p>BYO API keys and the random user identifier are stored in the iOS Keychain with device-only protection. Network requests use HTTPS. We do not store API keys on our servers, and production builds do not include developer test keys.</p>
+
+<h2>9. Changes</h2>
+<p>We may update this policy as the app evolves. Material changes will be reflected by updating the date on this page and, where appropriate, in-app notice.</p>
+
+<h2>10. Contact</h2>
+<p>Email: <a href="mailto:iocompile67692@gmail.com">iocompile67692@gmail.com</a><br>Or use Settings → Contact Support in the app.</p>
+</main>
+<footer><div class="wrap"><a href="index.html">Home</a><a href="support.html">Support</a><a href="terms.html">Terms of Use</a><br><br>© 2026 he zhou. All rights reserved.</div></footer>
+</body>
+</html>
