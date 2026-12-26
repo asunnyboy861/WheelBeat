@@ -1,0 +1,89 @@
+{
+  "identifier": "WheelBeatStoreKit",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": [
+      {"current": null, "enabled": false, "name": "Load Products"},
+      {"current": null, "enabled": false, "name": "Purchase"},
+      {"current": null, "enabled": false, "name": "Verification"},
+      {"current": null, "enabled": false, "name": "App Store Sync"},
+      {"current": null, "enabled": false, "name": "Subscription Status"},
+      {"current": null, "enabled": false, "name": "App Transaction"},
+      {"current": null, "enabled": false, "name": "Refund Request Sheet"},
+      {"current": null, "enabled": false, "name": "Manage Subscriptions"}
+    ]
+  },
+  "subscriptionGroups": [
+    {
+      "id": "WheelBeat_Pro",
+      "localizations": [
+        {
+          "description": "Unlock AI library repair and advanced loops",
+          "displayName": "WheelBeat Pro",
+          "locale": "en_US"
+        }
+      ],
+      "name": "WheelBeat Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "2.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "monthly_001",
+          "introductoryOffer": {
+            "internalID": "monthly_intro",
+            "paymentMode": "free",
+            "subscriptionPeriod": "7d"
+          },
+          "localizations": [
+            {
+              "description": "Fix messy tags with AI and unlock every Pro tool.",
+              "displayName": "WheelBeat Pro Monthly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.zzoutuo.WheelBeat.pro.monthly",
+          "recurringSubscriptionPeriod": "1m",
+          "referenceName": "WheelBeat Pro Monthly",
+          "subscriptionGroupID": "WheelBeat_Pro",
+          "type": "RecurringSubscription"
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "14.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "annual_001",
+          "introductoryOffer": {
+            "internalID": "annual_intro",
+            "paymentMode": "free",
+            "subscriptionPeriod": "7d"
+          },
+          "localizations": [
+            {
+              "description": "Best value: AI library repair, CD scan, all loops.",
+              "displayName": "WheelBeat Pro Annual",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.zzoutuo.WheelBeat.pro.annual",
+          "recurringSubscriptionPeriod": "1y",
+          "referenceName": "WheelBeat Pro Annual",
+          "subscriptionGroupID": "WheelBeat_Pro",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat scannt mit der Kamera die Rückseite einer CD nach Titelnamen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat uses the camera to scan a CD back cover for track names."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat usa la cámara para escanear la contraportada de un CD en busca de nombres de pistas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat utilise l'appareil photo pour numériser la couverture arrière d'un CD à la recherche de noms de pistes."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat は、カメラを使用して CD の裏表紙をスキャンしてトラック名を検索します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat는 카메라를 사용하여 CD 뒷면 표지에서 트랙 이름을 검색합니다."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat usa a câmera para digitalizar a contracapa de um CD em busca de nomes de faixas."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat 使用摄像头扫描 CD 封底以查找曲目名称。"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat verwendet ein von Ihnen ausgewähltes Foto, um die Rückseite einer CD zu lesen und Titelnamen zu korrigieren."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat uses a photo you choose to read a CD back cover and fix track names."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat utiliza una foto que usted elige para leer la contraportada de un CD y corregir los nombres de las pistas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat utilise une photo que vous choisissez pour lire la couverture arrière d'un CD et corriger les noms des pistes."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat は、選択した写真を使用して CD の裏表紙を読み取り、トラック名を修正します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat는 선택한 사진을 사용하여 CD 뒷표지를 읽고 트랙 이름을 수정합니다."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat usa uma foto que você escolhe para ler a contracapa de um CD e corrigir nomes de faixas."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelBeat 使用您选择的照片来读取 CD 封底并修复曲目名称。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

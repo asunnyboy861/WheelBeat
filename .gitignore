@@ -1,0 +1,12 @@
+.env
+keytext*.md
+COMPETITOR_REPORT.md
+app_audit*.md
+GLMProxySecret.txt
+WheelBeat.xcodeproj/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.DS_Store
+TR-*.MD
