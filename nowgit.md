@@ -17,7 +17,7 @@
 | Privacy Policy | https://asunnyboy861.github.io/WheelBeat/privacy.html | ✅ Active (200) |
 | Terms of Use | https://asunnyboy861.github.io/WheelBeat/terms.html | ✅ Active (200) |
 
-- App Store ID: ⏳ Not yet assigned — landing page "Download on the App Store" link uses placeholder `https://apps.apple.com/app/id6843000001`; replace with the real App Store ID after ASC app record creation.
+- App Store ID: `6852644320` — landing page "Download on the App Store" link points to `https://apps.apple.com/app/id6852644320`.
 - These URLs are wired in the app for Settings → Support Page / Privacy Policy / Terms of Use and the Paywall legal links.
 
 ## Backend services
